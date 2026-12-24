@@ -1,3 +1,28 @@
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/assets/banner-phone.svg">
+  <img src="docs/assets/banner.svg" width="100%" alt="SDN Topology: a POX controller that sees switches and links come and go, and keeps forwarding">
+</picture>
+
+<p align="center">
+<br>
+<b>Course project</b> &nbsp;·&nbsp; Computer Networks, PES University &nbsp;·&nbsp; <a href="#-proof-of-execution">Proof of execution</a>
+</p>
+
+## At a glance
+
+A POX controller for a two-switch Mininet network. It keeps a live map of switches and links, forwards traffic as a learning switch, and notices when a link goes down or comes back. The run below breaks the link between the switches, shows pings failing, restores it and shows them recover.
+
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/assets/flow-phone.svg">
+  <img src="docs/assets/flow.svg" width="100%" alt="Switch connects, the controller keeps a map, a learning switch installs flow rules, a link fails, then recovers">
+</picture>
+
+The iperf run in the screenshots reports about 99 Gbps. That is Mininet moving packets through the host's memory, not a real network, so it shows the forwarding works, not how fast a physical link would be.
+
+The full write-up with the code explanation and all 14 screenshots follows.
+
+---
+
 # SDN Topology Change Detection using POX & Mininet
 
 ---
